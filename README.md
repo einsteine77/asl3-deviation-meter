@@ -198,3 +198,7 @@ outstreamcmd = /bin/sh,-c,/usr/local/bin/m444-tap | /usr/bin/lame ... | /usr/bin
 | `/api/audio` | Live raw PCM, signed 16-bit, 8 kHz, mono |
 
 Originally written for N2UGS's WA2HKS 444.000 system in Western New York. Shared freely; use at your own risk.
+
+---
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/jmedinacs)
